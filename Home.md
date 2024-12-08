@@ -1,18 +1,20 @@
-# PostgreSQL High Availability Setup with Percona PostgreSQL
+### **Home**
 
-Welcome to the PostgreSQL HA Setup Wiki! This repository automates the deployment of a highly available PostgreSQL cluster using:
+#### Welcome to the **PostAnsible** Wiki!
 
-- **Percona PostgreSQL**
-- **Patroni** (for automatic failover)
-- **Pgpool-II** (for query routing and load balancing)
-- **Etcd** (for distributed consensus)
+**PostAnsible** is an automated deployment project for a highly available PostgreSQL cluster using Percona PostgreSQL, Patroni, Pgpool-II, and Etcd. This project simplifies the setup and management of PostgreSQL clusters with robust failover and load balancing.
 
-This guide includes step-by-step instructions for setting up, configuring, and testing the cluster.
+---
 
-## Quick Links
-- [Getting Started](https://github.com/your-repo/wiki/Getting-Started)
-- [Architecture Overview](https://github.com/your-repo/wiki/Architecture-Overview)
-- [Deployment Guide](https://github.com/your-repo/wiki/Deployment-Guide)
-- [Testing and Validation](https://github.com/your-repo/wiki/Testing-and-Validation)
-- [Troubleshooting](https://github.com/your-repo/wiki/Troubleshooting)
-- [References](https://github.com/your-repo/wiki/References)
+### **Table of Contents**
+
+1. [[Introduction](https://github.com/hafizhfadh/postansible/wiki/Introduction)](https://github.com/hafizhfadh/postansible/wiki/Introduction)
+2. [[Getting Started](https://github.com/hafizhfadh/postansible/wiki/Getting-Started)](https://github.com/hafizhfadh/postansible/wiki/Getting-Started)
+3. [[Architecture](https://github.com/hafizhfadh/postansible/wiki/Architecture)](https://github.com/hafizhfadh/postansible/wiki/Architecture)
+4. [[Deployment Guide](https://github.com/hafizhfadh/postansible/wiki/Deployment-Guide)](https://github.com/hafizhfadh/postansible/wiki/Deployment-Guide)
+5. [[Testing and Validation](https://github.com/hafizhfadh/postansible/wiki/Testing-and-Validation)](https://github.com/hafizhfadh/postansible/wiki/Testing-and-Validation)
+6. [[Customization](https://github.com/hafizhfadh/postansible/wiki/Customization)](https://github.com/hafizhfadh/postansible/wiki/Customization)
+7. [[Troubleshooting](https://github.com/hafizhfadh/postansible/wiki/Troubleshooting)](https://github.com/hafizhfadh/postansible/wiki/Troubleshooting)
+8. [[Contributing](https://github.com/hafizhfadh/postansible/wiki/Contributing)](https://github.com/hafizhfadh/postansible/wiki/Contributing)
+
+---
